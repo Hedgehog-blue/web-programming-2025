@@ -5,7 +5,7 @@ from django.shortcuts import render
 
 
 def index(request):
-    return HttpResponse('<h1 style="color:green;">Hello from the first app</h1>')
+    return HttpResponse('<h1 style="color:blue;">Hello from hedgie, sunshine!</h1>')
 
 
 def fancy_index(request):
@@ -18,4 +18,4 @@ def hello_name(request, name):
         'time': datetime.datetime.now(),
         'show_time': True
     }
-    return render(request, "hello/greet.html", data)
+    return render(request, "hello/blue.html", data)
